@@ -6,8 +6,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.demo.lab.dto.RegisterRequest;
-import com.demo.lab.model.User;
-import com.demo.lab.repository.UserRepository;
 import com.demo.lab.service.UserService;
 
 import lombok.RequiredArgsConstructor;

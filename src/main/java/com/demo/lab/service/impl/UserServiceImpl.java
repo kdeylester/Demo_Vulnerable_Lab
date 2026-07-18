@@ -5,6 +5,7 @@ import java.util.List;
 import org.springframework.stereotype.Service;
 
 import com.demo.lab.dao.UserResponse;
+import com.demo.lab.dto.LoginRequest;
 import com.demo.lab.dto.RegisterRequest;
 import com.demo.lab.model.User;
 import com.demo.lab.repository.UserRepository;
@@ -46,6 +47,13 @@ public class UserServiceImpl implements UserService {
                 savedUser.getPassword(),
                 savedUser.getRole());
 
+    }
+
+    @Override
+    public LoginRequest loginUser(LoginRequest request) {
+
+        return null;
+        
     }
 
 }
